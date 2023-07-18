@@ -50,6 +50,7 @@ Welcome to the helpyouimproveenglish wiki!
 點"開始測試填充單字"按鈕
 
 [[https://github.com/nelsonchung/helpyouimproveenglish/blob/main/githubwiki/9_ready_to_input_chinese_word.PNG|alt=Start to have the exam]
+[[https://github.com/nelsonchung/helpyouimproveenglish/blob/main/githubwiki/9_ready_to_input_chinese_word.PNG|alt=Input correct word]]
 
 輸入正確單字
 
