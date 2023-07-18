@@ -36,7 +36,7 @@ Welcome to the helpyouimproveenglish wiki!
 #### 測試單字(選項式)
 點"開始測試單字"按鈕
 
-[[https://github.com/nelsonchung/helpyouimproveenglish/blob/main/githubwiki/6_take_the_test.PNG|alt=Start to have the exam - Part I]]
+[[https://github.com/nelsonchung/helpyouimproveenglish/blob/main/githubwiki/6_take_the_test.PNG|alt=Start to have the exam]]
 
 正確
 
@@ -49,7 +49,7 @@ Welcome to the helpyouimproveenglish wiki!
 #### 測試單字(輸入方式)
 點"開始測試填充單字"按鈕
 
-[[https://github.com/nelsonchung/helpyouimproveenglish/blob/main/githubwiki/9_ready_to_input_chinese_word.PNG|alt=Start to have the exam - Part II]
+[[https://github.com/nelsonchung/helpyouimproveenglish/blob/main/githubwiki/9_ready_to_input_chinese_word.PNG|alt=Start to have the exam]
 
 輸入正確單字
 
