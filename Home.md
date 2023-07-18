@@ -1,7 +1,11 @@
 Welcome to the helpyouimproveenglish wiki!
 
+# 主畫面
+
+[[https://github.com/nelsonchung/helpyouimproveenglish/tree/main/githubwiki/1_mainpage.PNG|alt=Main Page]]
 
 # 如何使用
+
 
 
 
