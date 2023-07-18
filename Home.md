@@ -6,15 +6,63 @@ Welcome to the helpyouimproveenglish wiki!
 
 # 如何使用
 
-
-
-
+有以下功能
 
 ### 新增單字
 
+按下"進入主畫面"按鈕
+
+[[https://github.com/nelsonchung/helpyouimproveenglish/blob/main/githubwiki/2_englishpage.PNG|alt=English Page]]
+
+輸入"英文單字"與"中文單字"
+[[https://github.com/nelsonchung/helpyouimproveenglish/blob/main/githubwiki/3_input_englishword_mandarinword.PNG|alt=Input the English word and Mandarin word]]
+
+按下"新增單字到資料庫"
+
+[[https://github.com/nelsonchung/helpyouimproveenglish/blob/main/githubwiki/4_addword_done.PNG|alt=Add new word done]]
+
 ### 列出所有單字
+
+按下"顯示所有單字"
+
+[[https://github.com/nelsonchung/helpyouimproveenglish/blob/main/githubwiki/5_show_all_words.PNG|alt=Show all words]]
 
 ### 刪除單字
 
+
+
 ### 自動出考題
 
+#### 測試單字(選項式)
+點"開始測試單字"按鈕
+
+[[https://github.com/nelsonchung/helpyouimproveenglish/blob/main/githubwiki/6_take_the_test.PNG|alt=Start to have the exam - Part I]]
+
+正確
+
+[[https://github.com/nelsonchung/helpyouimproveenglish/blob/main/githubwiki/7_choose_the_right_word.PNG|alt=Correct answer]]
+
+錯誤
+
+[[https://github.com/nelsonchung/helpyouimproveenglish/blob/main/githubwiki/8_choose_the_wrong_word.PNG|alt=Wrong answer]]
+
+#### 測試單字(輸入方式)
+點"開始測試填充單字"按鈕
+
+[[https://github.com/nelsonchung/helpyouimproveenglish/blob/main/githubwiki/9_ready_to_input_chinese_word.PNG|alt=Start to have the exam - Part II]
+
+輸入正確單字
+
+[[https://github.com/nelsonchung/helpyouimproveenglish/blob/main/githubwiki/10_input_chinse_word_to_test.PNG|alt=Input correct word]]
+
+顯示正確回應
+
+[[https://github.com/nelsonchung/helpyouimproveenglish/blob/main/githubwiki/11_show_the_correct_word.PNG|alt=Response with correct answer]]
+
+輸入錯誤單字
+
+[[https://github.com/nelsonchung/helpyouimproveenglish/blob/main/githubwiki/12_input_wrong_word_to_test.PNG|alt=Input wrong word]]
+
+顯示錯誤回應
+
+[[https://github.com/nelsonchung/helpyouimproveenglish/blob/main/githubwiki/13_show_the_wrong_answer.PNG|alt=Response with wrong answer]]
