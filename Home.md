@@ -3,11 +3,13 @@
 
 ## Android
 0.0.3
+
 https://www.icloud.com/iclouddrive/0a0Qjz3dzrrpm5b_cfK2yGu6w#helpyouimproveenglish-0.0.3
 
 
 ## iOS
-[Contact Us](mailto:chihchun.chung@gmail.com)
+
+[請提供Apple ID給我們](mailto:chihchun.chung@gmail.com)
 
 
 # 主畫面
