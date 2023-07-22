@@ -2,6 +2,10 @@
 # Release
 
 ## Android
+0.0.5  (2023.7.22)
+
+https://www.icloud.com/iclouddrive/0d5HGsL6IpaE8jFfxSMawQ3Iw#helpyouimproveenglish-0.0.5
+
 0.0.4  (2023.7.21)
 
 https://www.icloud.com/iclouddrive/081zsc631ys_UmAcYeJ7v905w#helpyouimproveenglish-0.0.4
