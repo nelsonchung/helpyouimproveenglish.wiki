@@ -1,4 +1,4 @@
-歡迎來到 祝英文 wiki!
+歡迎來到 助英台 wiki!
 # Release
 
 ## Android
