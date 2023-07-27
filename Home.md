@@ -78,15 +78,15 @@ https://www.icloud.com/iclouddrive/0a0Qjz3dzrrpm5b_cfK2yGu6w#helpyouimproveengli
 ### 測試單字(輸入方式)
 點"開始測試填充單字"按鈕
 
-[[https://github.com/nelsonchung/helpyouimproveenglish/blob/main/githubwiki/9_ready_to_input_chinese_word.PNG|alt=Start to have the exam - Part I]]
+[[https://github.com/nelsonchung/helpyouimproveenglish/blob/main/githubwiki/9_ready_to_input_english_word.png|alt=Start to have the exam - Part I]]
 
 輸入正確單字
 
-[[https://github.com/nelsonchung/helpyouimproveenglish/blob/main/githubwiki/10_input_chinse_word_to_test.PNG|alt=Input correct word]]
+[[https://github.com/nelsonchung/helpyouimproveenglish/blob/main/githubwiki/10_input_english_word_to_test.png|alt=Input correct word]]
 
 顯示正確回應
 
-[[https://github.com/nelsonchung/helpyouimproveenglish/blob/main/githubwiki/11_show_the_correct_word.PNG|alt=Response with correct answer]]
+[[https://github.com/nelsonchung/helpyouimproveenglish/blob/main/githubwiki/11_show_the_correct_word.png|alt=Response with correct answer]]
 
 輸入錯誤單字
 
