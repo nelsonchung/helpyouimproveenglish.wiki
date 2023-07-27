@@ -86,7 +86,7 @@ https://www.icloud.com/iclouddrive/0a0Qjz3dzrrpm5b_cfK2yGu6w#helpyouimproveengli
 
 顯示正確回應
 
-[[https://github.com/nelsonchung/helpyouimproveenglish/blob/main/githubwiki/11_show_the_correct_word.png|alt=Response with correct answer]]
+[[https://github.com/nelsonchung/helpyouimproveenglish/blob/main/githubwiki/11_show_the_correct_word.PNG|alt=Response with correct answer]]
 
 輸入錯誤單字
 
