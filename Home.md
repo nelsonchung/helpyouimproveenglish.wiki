@@ -1,6 +1,11 @@
 歡迎來到 助英台 wiki!
 # Release
 
+## Apple
+
+0.0.7 (2023.7.27)
+https://apps.apple.com/tw/app/help-you-improve-english/id6451224101
+
 ## Android
 0.0.7 (2023.7.27)
 
