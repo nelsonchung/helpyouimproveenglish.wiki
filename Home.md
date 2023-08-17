@@ -1,4 +1,12 @@
 歡迎來到 助英台 wiki!
+
+# To Do List
+1. 使用者註冊登入功能
+2. 學習紀錄
+
+# Known issues
+1. TBD
+
 # Release
 
 ## Apple
