@@ -51,10 +51,6 @@ https://www.icloud.com/iclouddrive/0a0Qjz3dzrrpm5b_cfK2yGu6w#helpyouimproveengli
 
 ## 新增單字
 
-按下"進入主畫面"按鈕
-
-[[https://github.com/nelsonchung/helpyouimproveenglish/blob/main/githubwiki/2_englishpage.PNG|alt=English Page]]
-
 輸入"英文單字"與"中文單字"
 
 [[https://github.com/nelsonchung/helpyouimproveenglish/blob/main/githubwiki/2_input_word.png|alt=Input the English word and Mandarin word]]
