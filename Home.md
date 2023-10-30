@@ -38,14 +38,14 @@ https://www.icloud.com/iclouddrive/0a0Qjz3dzrrpm5b_cfK2yGu6w#helpyouimproveengli
 
 ## iOS
 
-[請提供Apple ID給我們](mailto:chihchun.chung@gmail.com)
+[用email提供Apple ID給我們](mailto:chihchun.chung@gmail.com)
 
 
 # 主畫面
 
 [[https://github.com/nelsonchung/helpyouimproveenglish/blob/main/githubwiki/1_english_page.png|alt=Main Page]]
 
-# 如何使用
+# 功能I
 
 有以下功能
 
@@ -84,3 +84,22 @@ https://www.icloud.com/iclouddrive/0a0Qjz3dzrrpm5b_cfK2yGu6w#helpyouimproveengli
 
 [[https://github.com/nelsonchung/helpyouimproveenglish/blob/main/githubwiki/9_test_fill_answer.png|alt=Start to have the exam - Part I]]
 
+# 功能II
+
+## 國中2500單字
+
+### 主畫面
+
+[[https://github.com/nelsonchung/helpyouimproveenglish/blob/main/githubwiki/10_junior_page.png|alt=Junior High School Page]]
+
+### 顯示單字
+
+[[https://github.com/nelsonchung/helpyouimproveenglish/blob/main/githubwiki/11_junior_page_show_word.png|alt=Junior High School Word page]]
+
+### 顯示所有單字
+
+[[https://github.com/nelsonchung/helpyouimproveenglish/blob/main/githubwiki/12_junior_page_show_all_words.png|alt=Junior High Scheeol All words page]]
+
+### 顯示我的最愛單字
+
+[[https://github.com/nelsonchung/helpyouimproveenglish/blob/main/githubwiki/13_junior_page_show_favorite_words.png|alt=Show My favorite words]]
