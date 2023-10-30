@@ -11,30 +11,11 @@
 
 ## Apple
 
-0.0.7 (2023.7.27)
-https://apps.apple.com/tw/app/help-you-improve-english/id6451224101
+1. TBD
 
 ## Android
-0.0.7 (2023.7.27)
 
-https://www.icloud.com/iclouddrive/0418GXiR1WZRtDds4dTW9CHDg#helpyouimprovedenglish-0.0.7
-
-0.0.6  (2023.7.23)
-
-https://www.icloud.com/iclouddrive/006ShGR1-wsCtwJxuLX3DH6zQ#helpyouimprovedenglish-0.0.6
-
-0.0.5  (2023.7.22)
-
-https://www.icloud.com/iclouddrive/0d5HGsL6IpaE8jFfxSMawQ3Iw#helpyouimproveenglish-0.0.5
-
-0.0.4  (2023.7.21)
-
-https://www.icloud.com/iclouddrive/081zsc631ys_UmAcYeJ7v905w#helpyouimproveenglish-0.0.4
-
-0.0.3  (2023.7.19)
-
-https://www.icloud.com/iclouddrive/0a0Qjz3dzrrpm5b_cfK2yGu6w#helpyouimproveenglish-0.0.3
-
+TBD
 
 ## iOS
 
