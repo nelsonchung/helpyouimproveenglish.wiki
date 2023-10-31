@@ -11,7 +11,8 @@
 
 ## Apple
 
-1. TBD
+0.2.6
+https://apps.apple.com/app/help-you-improve-english/id6451224101
 
 ## Android
 
